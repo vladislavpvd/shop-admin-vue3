@@ -1,0 +1,66 @@
+:root {
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --secondary: #f3f4f6;
+  --secondary-hover: #e5e7eb;
+  --danger: #ef4444;
+  --danger-bg: #fee2e2;
+  --danger-bg-hover: #fecaca;
+  --success: #10b981;
+  --success-bg: #d1fae5;
+
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --bg-page: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-input: #f9fafb;
+  --border-color: #e5e7eb;
+
+  --radius: 0.5rem;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --transition: all 150ms ease;
+}
+
+.dark {
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+  --secondary: #374151;
+  --secondary-hover: #4b5563;
+  --danger: #ef4444;
+  --danger-bg: #450a0a;
+  --danger-bg-hover: #7f1d1d;
+  --success: #10b981;
+  --success-bg: #064e3b;
+
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+  --bg-page: #111827;
+  --bg-card: #1f2937;
+  --bg-input: #374151;
+  --border-color: #374151;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.4);
+  --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+$primary: var(--primary);
+$primary-hover: var(--primary-hover);
+$secondary: var(--secondary);
+$secondary-hover: var(--secondary-hover);
+$danger: var(--danger);
+$danger-bg: var(--danger-bg);
+$danger-bg-hover: var(--danger-bg-hover);
+$success: var(--success);
+$success-bg: var(--success-bg);
+
+$text-main: var(--text-main);
+$text-muted: var(--text-muted);
+$bg-page: var(--bg-page);
+$radius: var(--radius);
+$shadow-sm: var(--shadow-sm);
+$shadow: var(--shadow);
+$shadow-hover: var(--shadow-hover);
+$transition: var(--transition);
